@@ -1,0 +1,7 @@
+bindshell proof: ~/cw_evidence/bindshell_proof.txt
+bindshell raw:   ~/cw_evidence/bindshell_1524_raw.txt
+smb upload:      ~/cw_evidence/smbclient_tmp_put.txt
+smb download:    ~/cw_evidence/tmp_proof_downloaded.txt
+web scans:       ~/cw_evidence/gobuster_http.txt, ~/cw_evidence/nikto_http.txt
+msf logs:        ~/cw_evidence/msf_samba_usermap.txt
+screenshots:     ~/cw_evidence/screenshots/

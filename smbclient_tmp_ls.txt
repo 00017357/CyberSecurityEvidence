@@ -1,0 +1,10 @@
+Anonymous login successful
+  .                                   D        0  Thu Oct 30 16:29:31 2025
+  ..                                 DR        0  Sun May 20 13:36:12 2012
+  .ICE-unix                          DH        0  Thu Oct 30 13:52:51 2025
+  .X11-unix                          DH        0  Thu Oct 30 13:53:23 2025
+  .X0-lock                           HR       11  Thu Oct 30 13:53:23 2025
+  4565.jsvc_up                        R        0  Thu Oct 30 13:53:58 2025
+  tmp_proof_from_00017357.txt         A       61  Thu Oct 30 16:29:31 2025
+
+		7282168 blocks of size 1024. 5437172 blocks available

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/bin/../share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.94SVN scan initiated Thu Oct 30 13:58:50 2025 as: nmap -sS -sV -p- -T4 -oA /root/cw_evidence/metasploitable_full 192.168.64.6 -->
+<nmaprun scanner="nmap" args="nmap -sS -sV -p- -T4 -oA /root/cw_evidence/metasploitable_full 192.168.64.6" start="1761850730" startstr="Thu Oct 30 13:58:50 2025" version="7.94SVN" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="192.168.64.6" addrtype="ipv4"/>
+<hostnames>
+</hostnames>
+</hosthint>

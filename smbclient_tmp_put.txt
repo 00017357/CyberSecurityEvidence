@@ -1,0 +1,2 @@
+putting file /root/cw_evidence/tmp_proof.txt as \tmp_proof_from_00017357.txt (7.4 kb/s) (average 7.4 kb/s)
+Anonymous login successful

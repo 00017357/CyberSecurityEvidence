@@ -1,0 +1,2 @@
+getting file \tmp_proof_from_00017357.txt of size 61 as /root/cw_evidence/tmp_proof_downloaded.txt (11.9 KiloBytes/sec) (average 11.9 KiloBytes/sec)
+Anonymous login successful

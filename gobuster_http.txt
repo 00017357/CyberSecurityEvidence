@@ -1,0 +1,13 @@
+/cgi-bin/            [33m (Status: 403)[0m [Size: 293]
+/dav                 [36m (Status: 301)[0m [Size: 315][34m [--> http://192.168.64.6/dav/][0m
+/.hta                [33m (Status: 403)[0m [Size: 289]
+/.htpasswd           [33m (Status: 403)[0m [Size: 294]
+/.htaccess           [33m (Status: 403)[0m [Size: 294]
+/index.php           [32m (Status: 200)[0m [Size: 891]
+/index               [32m (Status: 200)[0m [Size: 891]
+/phpMyAdmin          [36m (Status: 301)[0m [Size: 322][34m [--> http://192.168.64.6/phpMyAdmin/][0m
+/server-status       [33m (Status: 403)[0m [Size: 298]
+/test                [36m (Status: 301)[0m [Size: 316][34m [--> http://192.168.64.6/test/][0m
+/twiki               [36m (Status: 301)[0m [Size: 317][34m [--> http://192.168.64.6/twiki/][0m
+/phpinfo             [32m (Status: 200)[0m [Size: 47978]
+/phpinfo.php         [32m (Status: 200)[0m [Size: 47990]

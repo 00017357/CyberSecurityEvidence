@@ -1,0 +1,4 @@
+# Nmap 7.94SVN scan initiated Fri Oct 31 02:40:16 2025 as: nmap -p 139,445,1524,21,80,3306 -sV -oA /root/cw_evidence/post_enum 192.168.64.6
+Host: 192.168.64.6 ()	Status: Up
+Host: 192.168.64.6 ()	Ports: 21/open/tcp//ftp//vsftpd 2.3.4/, 80/open/tcp//http//Apache httpd 2.2.8 ((Ubuntu) DAV|2)/, 139/open/tcp//netbios-ssn//Samba smbd 3.X - 4.X (workgroup: WORKGROUP)/, 445/open/tcp//netbios-ssn//Samba smbd 3.X - 4.X (workgroup: WORKGROUP)/, 1524/open/tcp//bindshell//Metasploitable root shell/, 3306/open/tcp//mysql//MySQL 5.0.51a-3ubuntu5/
+# Nmap done at Fri Oct 31 02:40:40 2025 -- 1 IP address (1 host up) scanned in 24.47 seconds
